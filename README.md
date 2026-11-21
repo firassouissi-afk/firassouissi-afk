@@ -1,34 +1,37 @@
 <div align="center">
 
-# Hi, I'm Firas Souissi
-
-### Pilot in Progress · Computer Engineering Student
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=200&section=header&text=Firas%20Souissi&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Pilot%20in%20Progress%20%C2%B7%20Computer%20Engineering%20Student&descSize=18&descAlignY=60" alt="Firas Souissi banner" width="100%" />
 
 <a href="https://github.com/firassouissi-afk">
-  <img src="https://komarev.com/ghpvc/?username=firassouissi-afk&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0E75B6&center=true&vCenter=true&width=640&lines=Building+practical+software;Security-minded+developer;Full-stack+%C2%B7+Automation+%C2%B7+Ethical+hacking;President+of+Chess+Club+FST+%E2%99%9F%EF%B8%8F" alt="Typing animation" />
 </a>
-<a href="https://github.com/firassouissi-afk?tab=followers">
-  <img src="https://img.shields.io/github/followers/firassouissi-afk?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
+
+<br/>
+
+<a href="https://github.com/firassouissi-afk">
+  <img src="https://komarev.com/ghpvc/?username=firassouissi-afk&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </a>
 
 </div>
 
-## About me
+<br/>
 
-- Computer Engineering student at **FST** in Tunisia.
-- Building practical software, technology, and security-focused projects.
-- Currently working on a self-hosted **security awareness and phishing-simulation lab** for ethical training.
-- Exploring secure development, automation, and full-stack engineering.
-- President of [Chess Club FST](https://www.instagram.com/chess.club.fst/).
-- Founder of [Souissi Technologies](https://www.instagram.com/souissi_technologies/).
+## ⚡ About me
 
-## Tech stack
+- 🎓 Computer Engineering student at **FST** in Tunisia.
+- 🛠️ Building practical software, technology, and security-focused projects.
+- 🔐 Currently working on a self-hosted **security awareness and phishing-simulation lab** for ethical training.
+- 🚀 Exploring secure development, automation, and full-stack engineering.
+- ♟️ President of [Chess Club FST](https://www.instagram.com/chess.club.fst/).
+- 🏢 Founder of [Souissi Technologies](https://www.instagram.com/souissi_technologies/).
+
+## 🧰 Tech stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,css,html,java,js,linux,mysql,nodejs,php,python,qt,git,gcp,arduino,android,blender,unity,unreal" alt="Technologies: C, C++, C#, CSS, HTML, Java, JavaScript, Linux, MySQL, Node.js, PHP, Python, Qt, Git, Google Cloud, Arduino, Android, Blender, Unity, Unreal Engine" />
 </p>
 
-## GitHub statistics
+## 📊 GitHub statistics
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=firassouissi-afk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="Firas's GitHub statistics" />
@@ -39,7 +42,17 @@
   <img src="https://streak-stats.demolab.com?user=firassouissi-afk&theme=tokyonight&hide_border=true" alt="Firas's GitHub streak" />
 </div>
 
-## Connect with me
+## 🟩 Contributions in the last year
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/0e75b6/firassouissi-afk" alt="Firas's contributions in the last year" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=firassouissi-afk&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Firas's contribution activity graph" width="100%" />
+</div>
+
+## 🌐 Connect with me
 
 <p align="left">
   <a href="mailto:firas.souissi@etudiant-fst.utm.tn">
@@ -64,6 +77,8 @@
 
 <div align="center">
 
-### Thanks for visiting
+### Thanks for visiting 👋
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0e75b6&height=100&section=footer" alt="footer" width="100%" />
 
 </div>
