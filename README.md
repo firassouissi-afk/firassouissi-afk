@@ -8,6 +8,9 @@
 
 <br/>
 
+<a href="https://github.com/firassouissi-afk?tab=repositories">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffirassouissi-afk&query=%24.public_repos&label=Public%20repos&color=7c3aed&style=for-the-badge&logo=github&cacheSeconds=3600" alt="Public repositories" />
+</a>
 <a href="https://github.com/firassouissi-afk">
   <img src="https://komarev.com/ghpvc/?username=firassouissi-afk&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </a>
@@ -22,6 +25,7 @@
 - 🛠️ Building practical software, technology, and security-focused projects.
 - 🔐 Currently working on a self-hosted **security awareness and phishing-simulation lab** for ethical training.
 - 🚀 Exploring secure development, automation, and full-stack engineering.
+- 📦 **524+ public repositories** on GitHub (live count in the badge above).
 - ♟️ President of [Chess Club FST](https://www.instagram.com/chess.club.fst/).
 - 🏢 Founder of [Souissi Technologies](https://www.instagram.com/souissi_technologies/).
 
@@ -34,8 +38,8 @@
 ## 📊 GitHub statistics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=firassouissi-afk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="Firas's GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=firassouissi-afk&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Firas's most-used languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=firassouissi-afk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&cache_seconds=21600" alt="Firas's GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=firassouissi-afk&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&cache_seconds=21600" alt="Firas's most-used languages" />
 </div>
 
 <div align="center">
