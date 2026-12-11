@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://github.com/firassouissi-afk?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffirassouissi-afk&query=%24.public_repos&label=Public%20repos&color=7c3aed&style=for-the-badge&logo=github&cacheSeconds=3600" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffirassouissi-afk&query=%24.public_repos&label=Public%20repos&color=7c3aed&style=for-the-badge&logo=github&cacheSeconds=300&v=2" alt="Public repositories" />
 </a>
 <a href="https://github.com/firassouissi-afk">
   <img src="https://komarev.com/ghpvc/?username=firassouissi-afk&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
@@ -25,7 +25,7 @@
 - 🛠️ Building practical software, technology, and security-focused projects.
 - 🔐 Currently working on a self-hosted **security awareness and phishing-simulation lab** for ethical training.
 - 🚀 Exploring secure development, automation, and full-stack engineering.
-- 📦 **524+ public repositories** on GitHub (live count in the badge above).
+- 📦 Dozens of projects on GitHub, with the live public repo count in the badge above.
 - ♟️ President of [Chess Club FST](https://www.instagram.com/chess.club.fst/).
 - 🏢 Founder of [Souissi Technologies](https://www.instagram.com/souissi_technologies/).
 
