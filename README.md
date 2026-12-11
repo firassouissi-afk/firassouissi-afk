@@ -38,22 +38,12 @@
 ## 📊 GitHub statistics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=firassouissi-afk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&cache_seconds=21600" alt="Firas's GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=firassouissi-afk&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&cache_seconds=21600" alt="Firas's most-used languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=firassouissi-afk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&cache_seconds=21600&v=2" alt="Firas's GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=firassouissi-afk&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&cache_seconds=21600&v=2" alt="Firas's most-used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=firassouissi-afk&theme=tokyonight&hide_border=true" alt="Firas's GitHub streak" />
-</div>
-
-## 🟩 Contributions in the last year
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/0e75b6/firassouissi-afk" alt="Firas's contributions in the last year" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=firassouissi-afk&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Firas's contribution activity graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=firassouissi-afk&theme=tokyonight&hide_border=true&v=2" alt="Firas's GitHub streak" />
 </div>
 
 ## 🌐 Connect with me
